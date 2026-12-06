@@ -63,4 +63,4 @@ The dataset used in this project can be downloaded from the following link:
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is was part of academic coursework under subject ISB46703 PRINCIPLES OF ARTIFICIAL INTELLIGENCE in UniKL MIIT.
